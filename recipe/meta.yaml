@@ -1,15 +1,15 @@
 {% set version = "3.1.0" %}
-{% set hash = "4899ca9b7c176400e98d04110a452a49d1ad8423fa0ad6c38a881367e841926f" %}
+{% set hash = "00b9728112d3ad57870187cb1b9a93d216ba1a8ef45bb82f6e731fe7489a93aa" %}
 
 package:
   name: capytaine
   version: {{ version }}
 
 source:
-  # url: https://github.com/capytaine/capytaine/archive/refs/tags/v{{ version }}.tar.gz
+  url: https://github.com/capytaine/capytaine/archive/refs/tags/v{{ version }}.tar.gz
 
-  # For dry-run before making the release:
-  url: https://github.com/capytaine/capytaine/archive/refs/heads/master.tar.gz
+  # # For dry-run before making the release:
+  # url: https://github.com/capytaine/capytaine/archive/refs/heads/master.tar.gz
 
   sha256: {{ hash }}
 
